@@ -1,0 +1,3 @@
+Toán tử + tạo chuỗi ngay cả khi log bị tắt**: Khi dùng `"text " + var`, Java sẽ thực hiện phép cộng chuỗi trước khi gọi logger, gây lãng phí CPU và bộ nhớ.
+Parameterized logging (`{}`) chỉ tính toán khi cần**: Với cú pháp `logger.info("SP: {}, SL: {}", productId, qty)`, chuỗi chỉ được render khi mức log đó được bật, giúp tối ưu hiệu năng.
+Đảm bảo DRY và chính xác nguồn log**: Dùng annotation `@Slf4j` tự động tạo logger, tránh copy-paste sai class, đồng thời code gọn gàng và dễ bảo trì.  
